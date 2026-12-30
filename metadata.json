@@ -1,0 +1,6 @@
+{
+  "name": "Fishing Life",
+  "description": "Game Android 3D Open World Fishing Simulator dengan rumah pribadi, persiapan alat pancing, 7 kendaraan, kota & pedesaan bercabang, NPC hidup, cuaca dinamis, siklus siang-malam, dan mekanisme memancing realistis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
